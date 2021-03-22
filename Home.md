@@ -1,6 +1,2 @@
 ##### Welcome to the Proxy-Color-Tool wiki!
 Here you can learn how to implement this addon to your own work.
-
-### Index
-[Installation](./Install)
-[Proxy Samples](./Proxy_Samples)
