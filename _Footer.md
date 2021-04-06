@@ -1,0 +1,1 @@
+![ArkjGd Emblem](https://steamuserimages-a.akamaihd.net/ugc/1688247447894932446/12403A4C7B51EFDC412918E2B8B417F3A485508D/)
