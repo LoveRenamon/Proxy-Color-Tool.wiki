@@ -20,22 +20,28 @@ There are 7 total proxies included with this tool.
 * ColorSlot7  
   
 Treat each one like a "slot". You **can have** two or more of the same proxy on one model, but the _name_ argument will be overridden by the last loaded one.  
-You may also have **two or more** proxies in one vmt. Example: **ColorSlot1** sets `$color2` and **ColorSlot2** sets `$envmaptint`.
+You may also have **two or more** proxies in one vmt. Example: **ColorSlot1** sets `$color2` and **ColorSlot2** sets `$envmaptint`:  
 ```c
 Proxies 
 {
-	"ColorSlot6" // use the 6th color slot
+	"ColorSlot1" // use the 1st color slot
 		{
-		name "Color Name" // ID Name (displayed in the proxy color swep)
+		name "Color" // ID Name (displayed in the proxy color swep)
 		fcolor "0.111 0.512 0.337" // default color vector (RGB)
 		resultVar $color2 // tint $color2 parameter
+		}
+	"ColorSlot2" // use the 2nd color slot
+		{
+		name "Reflection Color" // ID Name (displayed in the proxy color swep)
+		fcolor "0.1 0.1 0.1" // default color vector (RGB)
+		resultVar $envmaptint // set $envmaptint parameter
 		}
 }
 ```
 
 ***
 
-**A .vmt that change a car bumper color using *_Slot 1_*:**
+**Most common is set each slot as a separated .vmt, as example a .vmt that change a car bumper color using *_Slot 1_*:**
 ```c
 Proxies 
 {
