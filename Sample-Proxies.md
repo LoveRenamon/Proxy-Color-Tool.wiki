@@ -114,4 +114,4 @@ Proxies
 }
 ```
 As resultm you can get some pearly, iridescent, or eve non-photorealistic effects:  
-![Result1](https://media.discordapp.net/attachments/432769633976582144/828787588457955348/rp_singularity_c170000.jpg?width=556&height=400) ![Result2](https://media.discordapp.net/attachments/432769633976582144/828787591401832458/rp_singularity_c170001.jpg?width=556&height=400)
+![Result1](https://media.discordapp.net/attachments/432769633976582144/828787588457955348/rp_singularity_c170000.jpg?width=500&height=350) ![Result2](https://media.discordapp.net/attachments/432769633976582144/828787591401832458/rp_singularity_c170001.jpg?width=500&height=350)
